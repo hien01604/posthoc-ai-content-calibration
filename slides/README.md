@@ -1,6 +1,6 @@
 # Post-Hoc Calibration of AI-Content Estimates Across Document Length
 
-Talk slides, RIVF 2026. [Download the PDF](https://cdn.jsdelivr.net/gh/hien01604/posthoc-ai-content-calibration@81c9ec950c3b/slides/RIVF2026_presentation.pdf).
+Presentation slides, RIVF 2026. [Download the PDF](https://cdn.jsdelivr.net/gh/hien01604/posthoc-ai-content-calibration@81c9ec950c3b/slides/RIVF2026_presentation.pdf).
 
 ![Slide 1](https://cdn.jsdelivr.net/gh/hien01604/posthoc-ai-content-calibration@81c9ec950c3b/slides/slide-01.jpg)
 
